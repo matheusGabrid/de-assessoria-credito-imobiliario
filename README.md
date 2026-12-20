@@ -63,3 +63,11 @@ A preencher na exportação para o GitHub, com os nomes reais dos arquivos (pág
 ## Autor
 
 Matheus Alves — estudante de Análise e Desenvolvimento de Sistemas.
+
+
+## Atualização Premium 2.0
+- Mantida a identidade visual e a estrutura PWA original.
+- Adicionados perfil do Diego, parceiros, Home Equity, melhorias de simulação (FGTS, comparação simultânea e WhatsApp), checklist do vendedor, SEO e transparência.
+- WhatsApp Praia Grande confirmado: (13) 99750-2466.
+- Antes de publicar, confirmar identificação empresarial/CNPJ, divulgação das instituições contratantes e dados de atendimento/privacidade de acordo com a realidade da operação. Não publicar depoimentos sem autorização.
+- Para atualizar a versão no GitHub Pages, substituir index.html e sw.js; manter os demais arquivos, inclusive a verificação Google e os ícones. A pasta completa pode ser usada como cópia de segurança.
