@@ -71,3 +71,10 @@ Matheus Alves — estudante de Análise e Desenvolvimento de Sistemas.
 - WhatsApp Praia Grande confirmado: (13) 99750-2466.
 - Antes de publicar, confirmar identificação empresarial/CNPJ, divulgação das instituições contratantes e dados de atendimento/privacidade de acordo com a realidade da operação. Não publicar depoimentos sem autorização.
 - Para atualizar a versão no GitHub Pages, substituir index.html e sw.js; manter os demais arquivos, inclusive a verificação Google e os ícones. A pasta completa pode ser usada como cópia de segurança.
+
+## Premium 3.0
+- Nova capa com retrato de Diego Elias, proporção editorial, navegação responsiva e identidade preto/dourado/creme.
+- Página `parceiros.html` e formulário independente, sem armazenamento próprio.
+- Quatro simuladores: SAC/Price, estimativa por renda, custos de compra e comparação ilustrativa de portabilidade. Cálculos no navegador, sem garantia de crédito ou CET; nenhum dado é enviado automaticamente.
+- Sitemap, metadados de compartilhamento, conteúdo educativo e prevenção de fraudes. Domínio próprio, CNPJ, testemunhos, métricas, indexação e integração privada de CRM dependem de informações, contas ou autorizações complementares.
+- A política de privacidade permanece disponível; o usuário revisa e envia mensagens pelo WhatsApp. 
